@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://blog.danskingdom.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://blog.danskingdom.com/" rel="alternate" type="text/html" /><updated>2026-11-20T16:16:16+00:00</updated><id>https://blog.danskingdom.com/feed.xml</id><title type="html">Daniel Schroeder’s Programming Blog</title><subtitle>Daniel Schroeder&apos;s Programming Blog - Sharing my tips, tricks, and code to help other developers be more productive. https://blog.danskingdom.com</subtitle><author><name>Daniel Schroeder</name></author><entry><title type="html">Avoid zero-day NuGet vulnerabilities with .NET 11+</title><link href="https://blog.danskingdom.com/Avoid-zero-day-NuGet-vulnerabilities-with--NET-11/" rel="alternate" type="text/html" title="Avoid zero-day NuGet vulnerabilities with .NET 11+" /><published>2026-11-19T00:00:00+00:00</published><updated>2026-11-19T00:00:00+00:00</updated><id>https://blog.danskingdom.com/Avoid-zero-day-NuGet-vulnerabilities-with--NET-11</id><content type="html" xml:base="https://blog.danskingdom.com/Avoid-zero-day-NuGet-vulnerabilities-with--NET-11/"><![CDATA[<p>In the age of AI, new zero-day vulnerabilities are showing up every day, and .NET NuGet packages are no exception.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://blog.danskingdom.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://blog.danskingdom.com/" rel="alternate" type="text/html" /><updated>2026-12-11T15:08:05+00:00</updated><id>https://blog.danskingdom.com/feed.xml</id><title type="html">Daniel Schroeder’s Programming Blog</title><subtitle>Daniel Schroeder&apos;s Programming Blog - Sharing my tips, tricks, and code to help other developers be more productive. https://blog.danskingdom.com</subtitle><author><name>Daniel Schroeder</name></author><entry><title type="html">Avoid zero-day NuGet vulnerabilities with .NET 11+</title><link href="https://blog.danskingdom.com/Avoid-zero-day-NuGet-vulnerabilities-with--NET-11/" rel="alternate" type="text/html" title="Avoid zero-day NuGet vulnerabilities with .NET 11+" /><published>2026-11-19T00:00:00+00:00</published><updated>2026-11-19T00:00:00+00:00</updated><id>https://blog.danskingdom.com/Avoid-zero-day-NuGet-vulnerabilities-with--NET-11</id><content type="html" xml:base="https://blog.danskingdom.com/Avoid-zero-day-NuGet-vulnerabilities-with--NET-11/"><![CDATA[<p>In the age of AI, new zero-day vulnerabilities are showing up every day, and .NET NuGet packages are no exception.</p>
 
 <p>Typically, package vulnerabilities are detected and taken down within the first couple days of hitting a package registry.
 However, if you (or one of your team members) had done a NuGet update on the same day as a vulnerability was released, your machine could end up compromised, or you may end up unknowingly shipping malicious code.</p>
@@ -886,7 +886,7 @@ You also get to type less by using the <code class="language-plaintext highlight
 
 <p>Happy Kuberneting!</p>
 
-<p>If you enjoyed this post, you might also like <a href="https://blog.danskingdom.com/Update-your-terminal-prompt-and-font-in-Windows-Terminal-and-VS-Code-and-Visual-Studio/">this post on using Oh My Posh and updating your terminal to use different fonts</a>.</p>]]></content><author><name>Daniel Schroeder</name></author><category term="Kubernetes" /><category term="PowerShell" /><category term="Productivity" /><category term="Kubernetes" /><category term="PowerShell" /><category term="Productivity" /><summary type="html"><![CDATA[If you work with Kubernetes on the command line using kubectl, you will appreciate kubecolor. Kubecolor is a small utility that adds colour to your kubectl output, making it easier to read and understand at a glance.]]></summary></entry><entry><title type="html">Handy Windows Command Prompt commands</title><link href="https://blog.danskingdom.com/Handy-Windows-Command-Prompt-commands/" rel="alternate" type="text/html" title="Handy Windows Command Prompt commands" /><published>2026-01-25T00:00:00+00:00</published><updated>2026-01-25T00:00:00+00:00</updated><id>https://blog.danskingdom.com/Handy-Windows-Command-Prompt-commands</id><content type="html" xml:base="https://blog.danskingdom.com/Handy-Windows-Command-Prompt-commands/"><![CDATA[<p>Below are some handy Windows Command Prompt commands that can help you troubleshoot and manage your system more effectively.</p>
+<p>If you enjoyed this post, you might also like <a href="https://blog.danskingdom.com/Update-your-terminal-prompt-and-font-in-Windows-Terminal-and-VS-Code-and-Visual-Studio/">this post on using Oh My Posh and updating your terminal to use different fonts</a>.</p>]]></content><author><name>Daniel Schroeder</name></author><category term="Kubernetes" /><category term="PowerShell" /><category term="Productivity" /><category term="Kubernetes" /><category term="PowerShell" /><category term="Productivity" /><summary type="html"><![CDATA[If you work with Kubernetes on the command line using kubectl, you will appreciate kubecolor. Kubecolor is a small utility that adds colour to your kubectl output, making it easier to read and understand at a glance.]]></summary></entry><entry><title type="html">Handy Windows Command Prompt commands</title><link href="https://blog.danskingdom.com/Handy-Windows-Command-Prompt-commands/" rel="alternate" type="text/html" title="Handy Windows Command Prompt commands" /><published>2026-01-25T00:00:00+00:00</published><updated>2026-12-11T00:00:00+00:00</updated><id>https://blog.danskingdom.com/Handy-Windows-Command-Prompt-commands</id><content type="html" xml:base="https://blog.danskingdom.com/Handy-Windows-Command-Prompt-commands/"><![CDATA[<p>Below are some handy Windows Command Prompt commands that can help you troubleshoot and manage your system more effectively.</p>
 
 <p>For commands that produce a lot of output, consider redirecting the output to a text file for easier reading.
 You can do this by appending <code class="language-plaintext highlighter-rouge">&gt; filename.txt</code> to the command.
@@ -925,6 +925,10 @@ Another option is appending <code class="language-plaintext highlighter-rouge">|
       <td>Clears the DNS resolver cache, which can help resolve certain connectivity issues.</td>
     </tr>
     <tr>
+      <td>logoff</td>
+      <td>Logs the current user out. Especially useful for signing out of a remote computer when the Windows Start button is not working properly, or simply to avoid using the mouse.</td>
+    </tr>
+    <tr>
       <td>powercfg /batteryreport</td>
       <td>Generates a detailed battery report for laptops, showing past usage and battery health.</td>
     </tr>
@@ -935,6 +939,14 @@ Another option is appending <code class="language-plaintext highlighter-rouge">|
     <tr>
       <td>sfc /scannow</td>
       <td>Scans all protected system files and replaces corrupted files with a cached copy.</td>
+    </tr>
+    <tr>
+      <td>shutdown /t 0</td>
+      <td>Shuts down the computer immediately. The <code class="language-plaintext highlighter-rouge">/t 0</code> parameter specifies a timeout of 0 seconds before shutdown.</td>
+    </tr>
+    <tr>
+      <td>shutdown /r /t 0</td>
+      <td>Restarts the computer immediately. The <code class="language-plaintext highlighter-rouge">/t 0</code> parameter specifies a timeout of 0 seconds before restart.</td>
     </tr>
     <tr>
       <td>whoami</td>
