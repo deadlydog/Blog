@@ -118,7 +118,7 @@ I was just using:
 "executable": "pwsh",
 ```
 
-Which led to the error.
+Which led to the `File not found` error.
 It's a quick and easy fix, but took me a while to figure it out.
 
 ## Why it possibly broke
@@ -147,4 +147,4 @@ If you have any different theories on why this broke in PowerShell 7.7, let me k
 
 Happy coding!
 
-![Example image](/assets/Posts/2026-12-12-PowerShell-7-7-broke-my-VS-Code-tasks--but-it-was-an-easy-fix/image-name.png)
+![Pwsh breaks VS Code tasks logo](/assets/Posts/2026-12-12-PowerShell-7-7-broke-my-VS-Code-tasks--but-it-was-an-easy-fix/pwsh-breaks-vs-code-tasks-logo.png)
