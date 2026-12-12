@@ -34,7 +34,7 @@
 					]
 				}
 			},
-			"command": "./Scripts/NewBlogPost.ps1",
+			"command": "${workspaceFolder}/Scripts/NewBlogPost.ps1",
 			"group": "none",
 			"presentation": {
 				"reveal": "always"
@@ -55,7 +55,7 @@
 					]
 				}
 			},
-			"command": "./Scripts/RenameBlogPost.ps1",
+			"command": "${workspaceFolder}/Scripts/RenameBlogPost.ps1",
 			"group": "none",
 			"presentation": {
 				"reveal": "always"
