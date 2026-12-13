@@ -139,6 +139,8 @@ The user directory paths look to just be shortcuts to the new random Program Fil
 Even after adding these 3 directories to my PATH environment variable, VS Code tasks still couldn't locate the Pwsh executable unless I included the file extension.
 The odd thing is that just using `pwsh` works fine from Pwsh, Windows PowerShell, and Command Prompt, so I'm not certain why VS Code needs to have the `.exe` extension specified for its tasks.
 
+I did find a user reported this bug to [the VS Code GitHub repository here](https://github.com/microsoft/vscode/issues/320669), but as of this writing there has been no response from the VS Code team.
+
 ## Conclusion
 
 Hopefully this helps you fix up your VS Code PowerShell tasks quickly.
