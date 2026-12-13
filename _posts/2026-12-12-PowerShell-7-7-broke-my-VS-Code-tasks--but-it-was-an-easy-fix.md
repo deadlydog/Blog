@@ -140,12 +140,13 @@ Even after adding these 3 directories to my PATH environment variable, VS Code t
 The odd thing is that just using `pwsh` works fine from Pwsh, Windows PowerShell, and Command Prompt, so I'm not certain why VS Code needs to have the `.exe` extension specified for its tasks.
 
 I did find a user reported this bug to [the VS Code GitHub repository here](https://github.com/microsoft/vscode/issues/320669), but as of this writing there has been no response from the VS Code team.
+It does mention this as the cause of the issue, which confirms my theory that the MSIX installer caused the problem:
+
+> Copilot tells me that VS Code's task runner uses Node.js's child_process.spawn which bypasses the MSIX execution alias resolution and therefore can no longer find the executable to run.
 
 ## Conclusion
 
 Hopefully this helps you fix up your VS Code PowerShell tasks quickly.
-
-If you have any different theories on why this broke in PowerShell 7.7, let me know in the comments below.
 
 Happy coding!
 
