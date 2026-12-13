@@ -57,7 +57,7 @@ However, you shouldn't hesitate to start on an STS version when creating new ser
 
 One caveat: If you are still deploying applications without using containers (for example, directly on a VM or physical server), be sure your hosting infrastructure has the required .NET runtime installed.
 
-If you were hesitant to adopt STS releases like I was, I hope I have convinced you otherwise.
+If you were hesitant to adopt STS releases like I was, I hope I have convinced you to reconsider.
 
 Happy coding!
 
