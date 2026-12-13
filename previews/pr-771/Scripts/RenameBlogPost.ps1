@@ -14,6 +14,9 @@ Write-Output "The following post will be renamed: $($postToRename.Name)"
 [string] $newPostTitle = Read-Host -Prompt "What is the new title of the blog post? (with spaces, capitalization, apostrophes, etc.). Leave blank to use the current title, but potentially a different date"
 [string] $newPostDate = Read-Host -Prompt "What should the date of the blog post be? (yyyy-MM-dd). Leave blank to use today's date"
 
+$newPostTitle = $newPostTitle.Trim()
+$newPostDate = $newPostDate.Trim()
+
 if ([string]::IsNullOrWhiteSpace($newPostTitle)) {
 	$newPostTitle =
 		Get-Content -Path $postToRename.FullName |
