@@ -560,6 +560,8 @@ The new MSIX package installs PowerShell in a random location within the user di
 <p>Even after adding these 3 directories to my PATH environment variable, VS Code tasks still couldn’t locate the Pwsh executable unless I included the file extension.
 The odd thing is that just using <code class="language-plaintext highlighter-rouge">pwsh</code> works fine from Pwsh, Windows PowerShell, and Command Prompt, so I’m not certain why VS Code needs to have the <code class="language-plaintext highlighter-rouge">.exe</code> extension specified for its tasks.</p>
 
+<p>I did find a user reported this bug to <a href="https://github.com/microsoft/vscode/issues/320669">the VS Code GitHub repository here</a>, but as of this writing there has been no response from the VS Code team.</p>
+
 <h2 id="conclusion">Conclusion</h2>
 
 <p>Hopefully this helps you fix up your VS Code PowerShell tasks quickly.</p>
