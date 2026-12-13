@@ -438,7 +438,7 @@ This is useful for automating repetitive tasks like building and publishing your
 
 <h2 id="the-problem">The problem</h2>
 
-<p>PowerShell 7.7 GA release became available on November 10th, 2026.
+<p>PowerShell 7.7 GA became available on November 10th, 2026.
 Shortly after updating from PowerShell 7.6 to 7.7, I noticed that my VS Code tasks using <code class="language-plaintext highlighter-rouge">pwsh</code> stopped working.
 They would all fail with the error message:</p>
 
@@ -558,7 +558,7 @@ The new MSIX package installs PowerShell in a random location within the user di
 <p>The user directory paths look to just be shortcuts to the new random Program Files path, as they are 0 bytes in size.</p>
 
 <p>Even after adding these 3 directories to my PATH environment variable, VS Code tasks still couldn’t locate the Pwsh executable unless I included the file extension.
-The odd thing is that just using <code class="language-plaintext highlighter-rouge">pwsh</code> works fine from Windows PowerShell and Command Prompt, so I’m not certain why VS Code needs to have the <code class="language-plaintext highlighter-rouge">.exe</code> extension specified for its tasks.</p>
+The odd thing is that just using <code class="language-plaintext highlighter-rouge">pwsh</code> works fine from Pwsh, Windows PowerShell, and Command Prompt, so I’m not certain why VS Code needs to have the <code class="language-plaintext highlighter-rouge">.exe</code> extension specified for its tasks.</p>
 
 <h2 id="conclusion">Conclusion</h2>
 
