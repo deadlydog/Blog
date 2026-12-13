@@ -73,7 +73,8 @@ jobs:
             const marker = '<!-- pr-preview-bot -->';
             const body =
               `${marker}\n` +
-              `🔍 **PR Preview deployed:** ${previewUrl}\n\n` +
+              `🔍 **PR Preview will be deployed to:** ${previewUrl}\n\n` +
+              `It may take a few minutes for the deployment to complete and the preview to become available.\n\n` +
               `_This preview is updated on every commit and will be removed when the PR is closed._`;
 
             const { data: comments } = await github.rest.issues.listComments({
