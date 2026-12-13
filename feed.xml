@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://blog.danskingdom.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://blog.danskingdom.com/" rel="alternate" type="text/html" /><updated>2026-12-13T00:23:04+00:00</updated><id>https://blog.danskingdom.com/feed.xml</id><title type="html">Daniel Schroeder’s Programming Blog</title><subtitle>Daniel Schroeder&apos;s Programming Blog - Sharing my tips, tricks, and code to help other developers be more productive. https://blog.danskingdom.com</subtitle><author><name>Daniel Schroeder</name></author><entry><title type="html">PowerShell 7.7 broke my VS Code tasks, but it was an easy fix</title><link href="https://blog.danskingdom.com/PowerShell-7-7-broke-my-VS-Code-tasks--but-it-was-an-easy-fix/" rel="alternate" type="text/html" title="PowerShell 7.7 broke my VS Code tasks, but it was an easy fix" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://blog.danskingdom.com/PowerShell-7-7-broke-my-VS-Code-tasks--but-it-was-an-easy-fix</id><content type="html" xml:base="https://blog.danskingdom.com/PowerShell-7-7-broke-my-VS-Code-tasks--but-it-was-an-easy-fix/"><![CDATA[<p>Visual Studio Code allows you to define custom tasks in a <code class="language-plaintext highlighter-rouge">.vscode/tasks.json</code> file.
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://blog.danskingdom.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://blog.danskingdom.com/" rel="alternate" type="text/html" /><updated>2026-12-13T18:26:06+00:00</updated><id>https://blog.danskingdom.com/feed.xml</id><title type="html">Daniel Schroeder’s Programming Blog</title><subtitle>Daniel Schroeder&apos;s Programming Blog - Sharing my tips, tricks, and code to help other developers be more productive. https://blog.danskingdom.com</subtitle><author><name>Daniel Schroeder</name></author><entry><title type="html">PowerShell 7.7 broke my VS Code tasks, but it was an easy fix</title><link href="https://blog.danskingdom.com/PowerShell-7-7-broke-my-VS-Code-tasks--but-it-was-an-easy-fix/" rel="alternate" type="text/html" title="PowerShell 7.7 broke my VS Code tasks, but it was an easy fix" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://blog.danskingdom.com/PowerShell-7-7-broke-my-VS-Code-tasks--but-it-was-an-easy-fix</id><content type="html" xml:base="https://blog.danskingdom.com/PowerShell-7-7-broke-my-VS-Code-tasks--but-it-was-an-easy-fix/"><![CDATA[<p>Visual Studio Code allows you to define custom tasks in a <code class="language-plaintext highlighter-rouge">.vscode/tasks.json</code> file.
 This is useful for automating repetitive tasks like building and publishing your project, running tests, or running any custom scripts you frequently use.</p>
 
 <h2 id="the-problem">The problem</h2>
@@ -13,7 +13,16 @@ They would all fail with the error message:</p>
 
 <h2 id="the-solution">The solution</h2>
 
-<p>The fix was to use <code class="language-plaintext highlighter-rouge">pwsh.exe</code> instead of <code class="language-plaintext highlighter-rouge">pwsh</code> for the shell executable in the <code class="language-plaintext highlighter-rouge">tasks.json</code> file for each PowerShell task.</p>
+<p>The fix was to use <code class="language-plaintext highlighter-rouge">pwsh.exe</code> instead of <code class="language-plaintext highlighter-rouge">pwsh</code> for the shell executable in the <code class="language-plaintext highlighter-rouge">tasks.json</code> file for each PowerShell task.
+That is, change:</p>
+
+<div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nl">"executable"</span><span class="p">:</span><span class="w"> </span><span class="s2">"pwsh"</span><span class="err">,</span><span class="w">
+</span></code></pre></div></div>
+
+<p>to:</p>
+
+<div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nl">"executable"</span><span class="p">:</span><span class="w"> </span><span class="s2">"pwsh.exe"</span><span class="err">,</span><span class="w">
+</span></code></pre></div></div>
 
 <h2 id="example-tasks">Example tasks</h2>
 
@@ -126,7 +135,7 @@ The new MSIX package installs PowerShell in a random location within the user di
 The odd thing is that just using <code class="language-plaintext highlighter-rouge">pwsh</code> works fine from Pwsh, Windows PowerShell, and Command Prompt, so I’m not certain why VS Code needs to have the <code class="language-plaintext highlighter-rouge">.exe</code> extension specified for its tasks.</p>
 
 <p>I did find a user reported this bug to <a href="https://github.com/microsoft/vscode/issues/320669">the VS Code GitHub repository here</a>, but as of this writing there has been no response from the VS Code team.
-It does mention this as the cause of the issue, which confirms my theory that the MSIX installer caused the problem:</p>
+It does mention this as the likely cause of the issue, which supports my theory that the MSIX installer caused the problem:</p>
 
 <blockquote>
   <p>Copilot tells me that VS Code’s task runner uses Node.js’s child_process.spawn which bypasses the MSIX execution alias resolution and therefore can no longer find the executable to run.</p>
