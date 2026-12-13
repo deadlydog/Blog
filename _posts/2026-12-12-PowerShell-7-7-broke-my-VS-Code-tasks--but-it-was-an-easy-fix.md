@@ -18,7 +18,7 @@ This is useful for automating repetitive tasks like building and publishing your
 
 ## The problem
 
-PowerShell 7.7 GA release became available on November 10th, 2026.
+PowerShell 7.7 GA became available on November 10th, 2026.
 Shortly after updating from PowerShell 7.6 to 7.7, I noticed that my VS Code tasks using `pwsh` stopped working.
 They would all fail with the error message:
 
@@ -137,7 +137,7 @@ For example, on my machine Pwsh 7.7 shows up at:
 The user directory paths look to just be shortcuts to the new random Program Files path, as they are 0 bytes in size.
 
 Even after adding these 3 directories to my PATH environment variable, VS Code tasks still couldn't locate the Pwsh executable unless I included the file extension.
-The odd thing is that just using `pwsh` works fine from Windows PowerShell and Command Prompt, so I'm not certain why VS Code needs to have the `.exe` extension specified for its tasks.
+The odd thing is that just using `pwsh` works fine from Pwsh, Windows PowerShell, and Command Prompt, so I'm not certain why VS Code needs to have the `.exe` extension specified for its tasks.
 
 ## Conclusion
 
