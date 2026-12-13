@@ -1,6 +1,6 @@
 ---
-title: "Don't fear the .NET Standard Term Support releases"
-permalink: /Dont-fear-the--NET-Standard-Term-Support-releases/
+title: "Don’t fear .NET Standard Term Support releases"
+permalink: /Don-t-fear--NET-Standard-Term-Support-releases/
 #date: 2099-01-15T00:00:00-06:00
 #last_modified_at: 2099-01-22
 comments_locked: false
@@ -61,4 +61,4 @@ If you were hesitant to adopt STS releases like I was, I hope I have convinced y
 
 Happy coding!
 
-![.NET logo with an upgrade arrow](/assets/Posts/2026-12-13-Dont-fear-the--NET-Standard-Term-Support-releases/dotnet-core-logo-with-upgrade-arrow.png)
+![.NET logo with an upgrade arrow](/assets/Posts/2026-12-13-Don-t-fear--NET-Standard-Term-Support-releases/dotnet-core-logo-with-upgrade-arrow.png)
