@@ -1,4 +1,79 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://blog.danskingdom.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://blog.danskingdom.com/" rel="alternate" type="text/html" /><updated>2026-12-13T20:17:52+00:00</updated><id>https://blog.danskingdom.com/feed.xml</id><title type="html">Daniel Schroeder’s Programming Blog</title><subtitle>Daniel Schroeder&apos;s Programming Blog - Sharing my tips, tricks, and code to help other developers be more productive. https://blog.danskingdom.com</subtitle><author><name>Daniel Schroeder</name></author><entry><title type="html">PowerShell 7.7 broke my VS Code tasks, but it was an easy fix</title><link href="https://blog.danskingdom.com/PowerShell-7-7-broke-my-VS-Code-tasks--but-it-was-an-easy-fix/" rel="alternate" type="text/html" title="PowerShell 7.7 broke my VS Code tasks, but it was an easy fix" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://blog.danskingdom.com/PowerShell-7-7-broke-my-VS-Code-tasks--but-it-was-an-easy-fix</id><content type="html" xml:base="https://blog.danskingdom.com/PowerShell-7-7-broke-my-VS-Code-tasks--but-it-was-an-easy-fix/"><![CDATA[<p>Visual Studio Code allows you to define custom tasks in a <code class="language-plaintext highlighter-rouge">.vscode/tasks.json</code> file.
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://blog.danskingdom.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://blog.danskingdom.com/" rel="alternate" type="text/html" /><updated>2026-12-13T20:46:26+00:00</updated><id>https://blog.danskingdom.com/feed.xml</id><title type="html">Daniel Schroeder’s Programming Blog</title><subtitle>Daniel Schroeder&apos;s Programming Blog - Sharing my tips, tricks, and code to help other developers be more productive. https://blog.danskingdom.com</subtitle><author><name>Daniel Schroeder</name></author><entry><title type="html">Don’t fear .NET Standard Term Support releases</title><link href="https://blog.danskingdom.com/Don-t-fear--NET-Standard-Term-Support-releases/" rel="alternate" type="text/html" title="Don’t fear .NET Standard Term Support releases" /><published>2026-12-13T00:00:00+00:00</published><updated>2026-12-13T00:00:00+00:00</updated><id>https://blog.danskingdom.com/Don-t-fear--NET-Standard-Term-Support-releases</id><content type="html" xml:base="https://blog.danskingdom.com/Don-t-fear--NET-Standard-Term-Support-releases/"><![CDATA[<p>.NET releases a new version in November every year.
+Even numbered versions (e.g. .NET 10) are Long Term Support (LTS) releases with 3 years of support.
+Odd numbered versions (e.g. .NET 11) are Standard Term Support (STS) releases with 2 years of support.</p>
+
+<h2 id="why-i-was-hesitant-to-adopt-sts-releases-before">Why I was hesitant to adopt STS releases before</h2>
+
+<p>Prior to .NET 9, STS releases only came with 18 months of support.
+This meant that .NET 7 would go out of support 6 months before .NET 6 did, giving developers less time to update their services to .NET 8 before support ended.</p>
+
+<ul>
+  <li>.NET 8: Released Nov 2023</li>
+  <li>.NET 7: Support ends May 2024 (6 months to update to .NET 8)</li>
+  <li>.NET 6: Support ends Nov 2024 (12 months to update to .NET 8)</li>
+</ul>
+
+<p>This was the main reason I, and many others, were hesitant to adopt STS releases.
+It only gave a 6 month window to update all services from .NET 7 to .NET 8, whereas .NET 6 services had a full year to update.</p>
+
+<h2 id="why-i-happily-adopt-sts-releases-now">Why I happily adopt STS releases now</h2>
+
+<p>Since .NET 9, the LTS release and next STS release both end support on the same date.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>.NET Version</th>
+      <th>Release Date</th>
+      <th>Support End Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>.NET 8 (LTS)</td>
+      <td>Nov 2023</td>
+      <td>Nov 10, 2026</td>
+    </tr>
+    <tr>
+      <td>.NET 9 (STS)</td>
+      <td>Nov 2024</td>
+      <td>Nov 10, 2026</td>
+    </tr>
+    <tr>
+      <td>.NET 10 (LTS)</td>
+      <td>Nov 2025</td>
+      <td>Nov 14, 2028</td>
+    </tr>
+    <tr>
+      <td>.NET 11 (STS)</td>
+      <td>Nov 2026</td>
+      <td>Nov 14, 2028</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>So now updating to the next .NET version from an LTS release or STS release both have the same amount of time before support ends.</p>
+
+<p>Every new version of .NET in recent years has come packed with performance and security improvements, and new runtime and tooling features.
+It is definitely worthwhile to update when possible.
+You can read more about improvements to each version on <a href="https://learn.microsoft.com/en-us/dotnet/core/whats-new/">the MS .NET release notes docs</a>.</p>
+
+<p>Also, recent .NET versions have a good track record of not introducing bugs or breaking changes.
+There’s the odd breaking change occasionally, but they’re usually quick and easy to fix, especially with AI tools these days.
+I would say that adopting an STS release is low risk and high reward.</p>
+
+<h2 id="conclusion">Conclusion</h2>
+
+<p>Depending on how many services you maintain, you may not want to update every service to the new .NET version every year; that process can take a lot of time and effort.
+However, you shouldn’t hesitate to start on an STS version when creating new services or projects.</p>
+
+<p>One caveat: If you are still deploying applications without using containers (for example, directly on a VM or physical server), be sure your hosting infrastructure has the required .NET runtime installed.</p>
+
+<p>If you were hesitant to adopt STS releases like I was, I hope I have convinced you to reconsider.</p>
+
+<p>Happy coding!</p>
+
+<p><img src="/assets/Posts/2026-12-13-Don-t-fear--NET-Standard-Term-Support-releases/dotnet-core-logo-with-upgrade-arrow.png" alt=".NET logo with an upgrade arrow" /></p>]]></content><author><name>Daniel Schroeder</name></author><category term="DevOps" /><category term="DotNet" /><category term="DevOps" /><category term="DotNet" /><summary type="html"><![CDATA[.NET releases a new version in November every year. Even numbered versions (e.g. .NET 10) are Long Term Support (LTS) releases with 3 years of support. Odd numbered versions (e.g. .NET 11) are Standard Term Support (STS) releases with 2 years of support.]]></summary></entry><entry><title type="html">PowerShell 7.7 broke my VS Code tasks, but it was an easy fix</title><link href="https://blog.danskingdom.com/PowerShell-7-7-broke-my-VS-Code-tasks--but-it-was-an-easy-fix/" rel="alternate" type="text/html" title="PowerShell 7.7 broke my VS Code tasks, but it was an easy fix" /><published>2026-12-12T00:00:00+00:00</published><updated>2026-12-12T00:00:00+00:00</updated><id>https://blog.danskingdom.com/PowerShell-7-7-broke-my-VS-Code-tasks--but-it-was-an-easy-fix</id><content type="html" xml:base="https://blog.danskingdom.com/PowerShell-7-7-broke-my-VS-Code-tasks--but-it-was-an-easy-fix/"><![CDATA[<p>Visual Studio Code allows you to define custom tasks in a <code class="language-plaintext highlighter-rouge">.vscode/tasks.json</code> file.
 This is useful for automating repetitive tasks like building and publishing your project, running tests, or running any custom scripts you frequently use.</p>
 
 <h2 id="the-problem">The problem</h2>
