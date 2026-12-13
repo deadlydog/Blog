@@ -52,7 +52,7 @@ I would say that adopting an STS release is low risk and high reward.
 
 ## Conclusion
 
-Depending on how many services you maintain, you may not want to update every service to the new .NET version every year; that process can be a lot of time and effort.
+Depending on how many services you maintain, you may not want to update every service to the new .NET version every year; that process can take a lot of time and effort.
 However, you shouldn't hesitate to start on an STS version when creating new services or projects.
 
 One caveat: If you are still deploying applications without using containers (for example, directly on a VM or physical server), be sure your hosting infrastructure has the required .NET runtime installed.
