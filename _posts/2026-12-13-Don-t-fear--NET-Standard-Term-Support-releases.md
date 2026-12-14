@@ -31,7 +31,7 @@ It only gave a 6 month window to update all services from .NET 7 to .NET 8, wher
 
 ## Why I happily adopt STS releases now
 
-Since .NET 9, the LTS release and next STS release both end support on the same date.
+Since .NET 9, the LTS release and next STS release both end support on the same date (read more on [the 2025 MS announcement](https://devblogs.microsoft.com/dotnet/dotnet-sts-releases-supported-for-24-months/)).
 
 | .NET Version  | Release Date | Support End Date |
 | ------------- | ------------ | ---------------- |
