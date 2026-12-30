@@ -1,5 +1,5 @@
 ---
-title: "Don’t fear .NET Standard Term Support releases"
+title: "Don't fear .NET Standard Term Support releases"
 permalink: /Don-t-fear--NET-Standard-Term-Support-releases/
 #date: 2099-01-15T00:00:00-06:00
 #last_modified_at: 2099-01-22
